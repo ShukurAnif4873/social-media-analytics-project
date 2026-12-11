@@ -1,0 +1,9 @@
+{
+  "posts": [
+    {"author":"user01","content":"I feel sad and lonely today. Everything seems hopeless.","source_platform":"Demo"},
+    {"author":"user02","content":"I hate how this situation turned out. I am angry and disappointed.","source_platform":"Demo"},
+    {"author":"user03","content":"I am happy and grateful for the wonderful support.","source_platform":"Demo"},
+    {"author":"user04","content":"The weather is cloudy and the bus arrives at noon.","source_platform":"Demo"},
+    {"author":"user05","content":"Stress and anxiety are making this week difficult.","source_platform":"Demo"}
+  ]
+}
